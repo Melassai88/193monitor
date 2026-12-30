@@ -1,0 +1,2972 @@
+[
+{
+"id": "35454",
+"pays": "ar",
+"nom": "Infobae",
+"dom": "infobae.com",
+"lg": "es",
+"url": "https://www.infobae.com/arc/outboundfeeds/news-sitemap2/",
+"plan": true
+},
+{
+"id": "23472",
+"pays": "ar",
+"nom": "La Nación",
+"dom": "lanacion.com.ar",
+"lg": "es",
+"url": "https://www.lanacion.com.ar/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "135427",
+"pays": "ar",
+"nom": "TN",
+"dom": "tn.com.ar",
+"lg": "es",
+"url": "https://tn.com.ar/arc/outboundfeeds/news-sitemap/?outputType=xml",
+"plan": true
+},
+{
+"id": "101692",
+"pays": "ar",
+"nom": "Ámbito",
+"dom": "ambito.com",
+"lg": "es",
+"url": "https://www.ambito.com/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "69219",
+"pays": "ar",
+"nom": "Perfil",
+"dom": "perfil.com",
+"lg": "es",
+"url": "https://www.perfil.com/sitemap/news.xml",
+"plan": true
+},
+{
+"id": "425752",
+"pays": "ar",
+"nom": "Clarín",
+"dom": "clarin.com",
+"lg": "es",
+"url": "https://www.clarin.com/sitemaps/sitemap_google_news.xml",
+"plan": true
+},
+{
+"id": "80032",
+"pays": "ar",
+"nom": "MDZ",
+"dom": "mdzol.com",
+"lg": "es",
+"url": "https://www.mdzol.com/sitemaps/news.xml",
+"plan": true
+},
+{
+"id": "72267",
+"pays": "ar",
+"nom": "Página/12",
+"dom": "pagina12.com.ar",
+"lg": "es",
+"url": "https://www.pagina12.com.ar/arc/outboundfeeds/breakingnews-sitemap.xml",
+"plan": true
+},
+{
+"id": "60367",
+"pays": "ar",
+"nom": "La Gaceta",
+"dom": "lagaceta.com.ar",
+"lg": "es",
+"url": "https://www.lagaceta.com.ar/rss/sitemap_news",
+"plan": true
+},
+{
+"id": "431160",
+"pays": "ar",
+"nom": "elDiarioAR",
+"dom": "eldiarioar.com",
+"lg": "es",
+"url": "https://www.eldiarioar.com/sitemap_google_news_a59a1.xml",
+"plan": true
+},
+{
+"id": "60366",
+"pays": "ar",
+"nom": "El Cronista",
+"dom": "cronista.com",
+"lg": "es",
+"url": "https://www.cronista.com/arc/outboundfeeds/sitemap-news/latest/?outputType=xml",
+"plan": true
+},
+{
+"id": "66881",
+"pays": "ar",
+"nom": "Los Andes",
+"dom": "losandes.com.ar",
+"lg": "es",
+"url": "https://www.losandes.com.ar/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "479032",
+"pays": "ar",
+"nom": "C5N",
+"dom": "c5n.com",
+"lg": "es",
+"url": "https://www.c5n.com/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "391822",
+"pays": "ar",
+"nom": "A24",
+"dom": "a24.com",
+"lg": "es",
+"url": "https://www.a24.com/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "102712",
+"pays": "ar",
+"nom": "Crónica",
+"dom": "cronica.com.ar",
+"lg": "es",
+"url": "https://www.cronica.com.ar/files/rss/ultimas-noticias.xml",
+"plan": false
+},
+{
+"id": "77646",
+"pays": "ar",
+"nom": "La Capital",
+"dom": "lacapital.com.ar",
+"lg": "es",
+"url": "https://www.lacapital.com.ar/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "127759",
+"pays": "br",
+"nom": "IstoÉ",
+"dom": "istoe.com.br",
+"lg": "pt",
+"url": "https://istoe.com.br/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "156779",
+"pays": "br",
+"nom": "Estado de Minas",
+"dom": "em.com.br",
+"lg": "pt",
+"url": "https://www.em.com.br/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "35749",
+"pays": "br",
+"nom": "Terra",
+"dom": "terra.com.br",
+"lg": "pt",
+"url": "https://www.terra.com.br/rss",
+"plan": false
+},
+{
+"id": "408685",
+"pays": "br",
+"nom": "CNN Brasil",
+"dom": "cnnbrasil.com.br",
+"lg": "pt",
+"url": "https://admin.cnnbrasil.com.br/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "23759",
+"pays": "br",
+"nom": "O Globo",
+"dom": "oglobo.globo.com",
+"lg": "pt",
+"url": "https://oglobo.globo.com/sitemap/oglobo/news.xml",
+"plan": true
+},
+{
+"id": "127729",
+"pays": "br",
+"nom": "R7",
+"dom": "noticias.r7.com",
+"lg": "pt",
+"url": "https://noticias.r7.com/arc/outboundfeeds/sitemap-news/?outputType=xml",
+"plan": true
+},
+{
+"id": "77986",
+"pays": "br",
+"nom": "Valor Econômico",
+"dom": "valor.globo.com",
+"lg": "pt",
+"url": "https://valor.globo.com/sitemap/valor/news.xml",
+"plan": true
+},
+{
+"id": "329302",
+"pays": "br",
+"nom": "Poder360",
+"dom": "poder360.com.br",
+"lg": "pt",
+"url": "https://www.poder360.com.br/feed/",
+"plan": false
+},
+{
+"id": "291832",
+"pays": "br",
+"nom": "Metrópoles",
+"dom": "metropoles.com",
+"lg": "pt",
+"url": "https://www.metropoles.com/sitemap/google-news.xml",
+"plan": true
+},
+{
+"id": "78933",
+"pays": "br",
+"nom": "Exame",
+"dom": "exame.com",
+"lg": "pt",
+"url": "https://exame.com/feed/",
+"plan": false
+},
+{
+"id": "106211",
+"pays": "br",
+"nom": "Correio Braziliense",
+"dom": "correiobraziliense.com.br",
+"lg": "pt",
+"url": "https://www.correiobraziliense.com.br/sitemap/map/day/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "4305",
+"pays": "br",
+"nom": "Folha de S.Paulo",
+"dom": "www1.folha.uol.com.br",
+"lg": "pt",
+"url": "https://www1.folha.uol.com.br/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "170757",
+"pays": "br",
+"nom": "Jovem Pan",
+"dom": "jovempan.com.br",
+"lg": "pt",
+"url": "https://jovempan.com.br/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "162994",
+"pays": "br",
+"nom": "Gazeta do Povo",
+"dom": "gazetadopovo.com.br",
+"lg": "pt",
+"url": "https://www.gazetadopovo.com.br/2026/12/2026-12-30-gnews.xml",
+"plan": true
+},
+{
+"id": "102061",
+"pays": "br",
+"nom": "CartaCapital",
+"dom": "cartacapital.com.br",
+"lg": "pt",
+"url": "https://cartacapital.com.br/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "114051",
+"pays": "br",
+"nom": "Agência Brasil",
+"dom": "agenciabrasil.ebc.com.br",
+"lg": "pt",
+"url": "https://agenciabrasil.ebc.com.br/googlenews.xml",
+"plan": true
+},
+{
+"id": "145357",
+"pays": "br",
+"nom": "Brasil de Fato",
+"dom": "brasildefato.com.br",
+"lg": "pt",
+"url": "https://www.brasildefato.com.br/feed/",
+"plan": false
+},
+{
+"id": "496146",
+"pays": "br",
+"nom": "O Antagonista",
+"dom": "oantagonista.com.br",
+"lg": "pt",
+"url": "https://oantagonista.com.br/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "763641",
+"pays": "br",
+"nom": "Band",
+"dom": "band.com.br",
+"lg": "pt",
+"url": "https://www.band.com.br/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "409253",
+"pays": "br",
+"nom": "UOL",
+"dom": "uol.com.br",
+"lg": "pt",
+"url": "https://www.uol.com.br/esporte/sitemap/v2/news-01.xml",
+"plan": true
+},
+{
+"id": "55069",
+"pays": "ca",
+"nom": "Toronto Star",
+"dom": "thestar.com",
+"lg": "en",
+"url": "https://www.thestar.com/tncms/sitemap/news.xml",
+"plan": true
+},
+{
+"id": "191093",
+"pays": "ca",
+"nom": "CTV News",
+"dom": "ctvnews.ca",
+"lg": "en",
+"url": "https://www.ctvnews.ca/arc/outboundfeeds/sitemap-news/latest/",
+"plan": true
+},
+{
+"id": "64536",
+"pays": "ca",
+"nom": "National Post",
+"dom": "nationalpost.com",
+"lg": "en",
+"url": "https://nationalpost.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "143504",
+"pays": "ca",
+"nom": "Global News",
+"dom": "globalnews.ca",
+"lg": "en",
+"url": "http://globalnews.ca/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "229445",
+"pays": "ca",
+"nom": "Radio-Canada",
+"dom": "ici.radio-canada.ca",
+"lg": "fr",
+"url": "https://ici.radio-canada.ca/info/rss/dernieres-nouvelles",
+"plan": false
+},
+{
+"id": "177493",
+"pays": "ca",
+"nom": "Le Journal de Montréal",
+"dom": "journaldemontreal.com",
+"lg": "fr",
+"url": "https://www.journaldemontreal.com/news.xml",
+"plan": true
+},
+{
+"id": "56897",
+"pays": "ca",
+"nom": "Toronto Sun",
+"dom": "torontosun.com",
+"lg": "en",
+"url": "https://torontosun.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "85291",
+"pays": "ca",
+"nom": "Vancouver Sun",
+"dom": "vancouversun.com",
+"lg": "en",
+"url": "https://vancouversun.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "64678",
+"pays": "ca",
+"nom": "Montreal Gazette",
+"dom": "montrealgazette.com",
+"lg": "en",
+"url": "https://montrealgazette.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "176436",
+"pays": "ca",
+"nom": "Ottawa Citizen",
+"dom": "ottawacitizen.com",
+"lg": "en",
+"url": "https://ottawacitizen.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "110267",
+"pays": "cn",
+"nom": "Global Times (Huanqiu)",
+"dom": "3w.huanqiu.com",
+"lg": "zh",
+"url": "https://3w.huanqiu.com/rss",
+"plan": false
+},
+{
+"id": "6451",
+"pays": "cn",
+"nom": "People's Daily Online (English)",
+"dom": "en.people.cn",
+"lg": "en",
+"url": "http://en.people.cn/sitemap_index.xml",
+"plan": true
+},
+{
+"id": "132203",
+"pays": "de",
+"nom": "Deutsche Welle",
+"dom": "dw.com",
+"lg": "es",
+"url": "https://www.dw.com/en/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "2581",
+"pays": "de",
+"nom": "n-tv",
+"dom": "n-tv.de",
+"lg": "de",
+"url": "https://www.n-tv.de/news.xml",
+"plan": true
+},
+{
+"id": "227153",
+"pays": "de",
+"nom": "Deutschlandfunk",
+"dom": "deutschlandfunk.de",
+"lg": "de",
+"url": "https://www.deutschlandfunk.de/europathemen-100.sitemap",
+"plan": true
+},
+{
+"id": "851",
+"pays": "de",
+"nom": "Münchner Merkur",
+"dom": "merkur.de",
+"lg": "de",
+"url": "https://www.merkur.de/news.xml",
+"plan": true
+},
+{
+"id": "654",
+"pays": "de",
+"nom": "Die Welt",
+"dom": "welt.de",
+"lg": "de",
+"url": "https://www.welt.de/sitemaps/newssitemap/newssitemap.xml",
+"plan": true
+},
+{
+"id": "630",
+"pays": "de",
+"nom": "Handelsblatt",
+"dom": "handelsblatt.com",
+"lg": "de",
+"url": "https://www.handelsblatt.com/sitemapExternal/news.xml",
+"plan": true
+},
+{
+"id": "28690",
+"pays": "de",
+"nom": "Frankfurter Rundschau",
+"dom": "fr.de",
+"lg": "de",
+"url": "https://www.fr.de/news.xml",
+"plan": true
+},
+{
+"id": "64853",
+"pays": "de",
+"nom": "t-online",
+"dom": "t-online.de",
+"lg": "de",
+"url": "https://www.t-online.de/feed.rss",
+"plan": false
+},
+{
+"id": "615",
+"pays": "de",
+"nom": "Tagesschau",
+"dom": "tagesschau.de",
+"lg": "de",
+"url": "https://www.tagesschau.de/index~atom.xml",
+"plan": false
+},
+{
+"id": "838",
+"pays": "de",
+"nom": "Der Tagesspiegel",
+"dom": "tagesspiegel.de",
+"lg": "de",
+"url": "https://www.tagesspiegel.de/news.xml",
+"plan": true
+},
+{
+"id": "1345",
+"pays": "de",
+"nom": "Frankfurter Allgemeine Zeitung",
+"dom": "faz.net",
+"lg": "de",
+"url": "https://www.faz.net/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "650",
+"pays": "de",
+"nom": "Der Spiegel",
+"dom": "spiegel.de",
+"lg": "de",
+"url": "https://www.spiegel.de/sitemaps/news-de.xml",
+"plan": true
+},
+{
+"id": "1047",
+"pays": "de",
+"nom": "WirtschaftsWoche",
+"dom": "wiwo.de",
+"lg": "de",
+"url": "https://www.wiwo.de/sitemapExternal/news.xml",
+"plan": true
+},
+{
+"id": "1028",
+"pays": "de",
+"nom": "taz",
+"dom": "taz.de",
+"lg": "de",
+"url": "https://taz.de/sitemap-google-news.xml",
+"plan": true
+},
+{
+"id": "273",
+"pays": "de",
+"nom": "Rheinische Post",
+"dom": "rp-online.de",
+"lg": "de",
+"url": "https://www.rp-online.de/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "1055",
+"pays": "de",
+"nom": "Berliner Zeitung",
+"dom": "berliner-zeitung.de",
+"lg": "de",
+"url": "https://www.berliner-zeitung.de/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "97419",
+"pays": "de",
+"nom": "Bild",
+"dom": "bild.de",
+"lg": "de",
+"url": "https://www.bild.de/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "77738",
+"pays": "eg",
+"nom": "Youm7",
+"dom": "youm7.com",
+"lg": "ar",
+"url": "https://www.youm7.com/sitemap/google-news-1.xml",
+"plan": true
+},
+{
+"id": "253254",
+"pays": "eg",
+"nom": "Al Dostor",
+"dom": "dostor.org",
+"lg": "ar",
+"url": "https://www.dostor.org/sitemap/news.xml",
+"plan": true
+},
+{
+"id": "200324",
+"pays": "eg",
+"nom": "El Watan",
+"dom": "elwatannews.com",
+"lg": "ar",
+"url": "https://www.elwatannews.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "216915",
+"pays": "eg",
+"nom": "Al Gomhuria",
+"dom": "gomhuriaonline.com",
+"lg": "ar",
+"url": "https://www.gomhuriaonline.com/newsmap.xml",
+"plan": true
+},
+{
+"id": "208990",
+"pays": "eg",
+"nom": "Vetogate",
+"dom": "vetogate.com",
+"lg": "ar",
+"url": "https://www.vetogate.com/newsmap.xml",
+"plan": true
+},
+{
+"id": "196106",
+"pays": "eg",
+"nom": "Egypt Independent",
+"dom": "egyptindependent.com",
+"lg": "en",
+"url": "https://www.egyptindependent.com/feed/",
+"plan": false
+},
+{
+"id": "79352",
+"pays": "eg",
+"nom": "Daily News Egypt",
+"dom": "dailynewsegypt.com",
+"lg": "en",
+"url": "https://dailynewsegypt.com/sitemap.rss",
+"plan": false
+},
+{
+"id": "58463",
+"pays": "es",
+"nom": "Europa Press",
+"dom": "europapress.es",
+"lg": "es",
+"url": "https://www.europapress.es/news_sitemap_1.xml",
+"plan": true
+},
+{
+"id": "289373",
+"pays": "es",
+"nom": "EFE",
+"dom": "efe.com",
+"lg": "es",
+"url": "https://efe.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "5939",
+"pays": "es",
+"nom": "ABC",
+"dom": "abc.es",
+"lg": "es",
+"url": "https://www.abc.es/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "195125",
+"pays": "es",
+"nom": "elDiario.es",
+"dom": "eldiario.es",
+"lg": "es",
+"url": "https://www.eldiario.es/sitemap_google_news_25b87.xml",
+"plan": true
+},
+{
+"id": "65788",
+"pays": "es",
+"nom": "COPE",
+"dom": "cope.es",
+"lg": "es",
+"url": "https://www.cope.es/api/es/news/rss.xml",
+"plan": false
+},
+{
+"id": "97383",
+"pays": "es",
+"nom": "El País",
+"dom": "elpais.com",
+"lg": "es",
+"url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+"plan": false
+},
+{
+"id": "4888",
+"pays": "es",
+"nom": "La Razón",
+"dom": "larazon.es",
+"lg": "es",
+"url": "https://www.larazon.es/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "285038",
+"pays": "es",
+"nom": "El Español",
+"dom": "elespanol.com",
+"lg": "es",
+"url": "https://www.elespanol.com/sitemap_google_news.xml",
+"plan": true
+},
+{
+"id": "5946",
+"pays": "es",
+"nom": "La Vanguardia",
+"dom": "lavanguardia.com",
+"lg": "es",
+"url": "https://www.lavanguardia.com/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "89467",
+"pays": "es",
+"nom": "RTVE",
+"dom": "rtve.es",
+"lg": "es",
+"url": "https://www.rtve.es/sitemaps/sitemaps-news.xml",
+"plan": true
+},
+{
+"id": "54412",
+"pays": "es",
+"nom": "20 Minutos",
+"dom": "20minutos.es",
+"lg": "es",
+"url": "https://www.20minutos.es/rss",
+"plan": false
+},
+{
+"id": "4303",
+"pays": "es",
+"nom": "El Mundo",
+"dom": "elmundo.es",
+"lg": "es",
+"url": "https://www.elmundo.es/sitemaps/videoct_news_ba306c30e4f41fc8f7a5e2d166e42a3b.xml",
+"plan": true
+},
+{
+"id": "123711",
+"pays": "es",
+"nom": "laSexta",
+"dom": "lasexta.com",
+"lg": "es",
+"url": "https://www.lasexta.com/sitemaps/news.xml",
+"plan": true
+},
+{
+"id": "283826",
+"pays": "es",
+"nom": "OKdiario",
+"dom": "okdiario.com",
+"lg": "es",
+"url": "https://okdiario.com/sitemaps/okd-sitemap-google-news.xml",
+"plan": true
+},
+{
+"id": "6878",
+"pays": "es",
+"nom": "Expansión",
+"dom": "expansion.com",
+"lg": "es",
+"url": "https://www.expansion.com/rss/googlenews/portada.xml",
+"plan": false
+},
+{
+"id": "64758",
+"pays": "fr",
+"nom": "Mediapart",
+"dom": "mediapart.fr",
+"lg": "fr",
+"url": "https://www.mediapart.fr/news_sitemap_editor_choice.xml",
+"plan": true
+},
+{
+"id": "415918",
+"pays": "fr",
+"nom": "RFI",
+"dom": "rfi.fr",
+"lg": "fr",
+"url": "https://www.rfi.fr/sitemaps/fr/news.xml",
+"plan": true
+},
+{
+"id": "62218",
+"pays": "fr",
+"nom": "France 24",
+"dom": "france24.com",
+"lg": "fr",
+"url": "https://www.france24.com/sitemaps/fr/news.xml",
+"plan": true
+},
+{
+"id": "193986",
+"pays": "fr",
+"nom": "franceinfo (francetvinfo.fr)",
+"dom": "francetvinfo.fr",
+"lg": "fr",
+"url": "https://www.franceinfo.fr/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "2386",
+"pays": "fr",
+"nom": "Le Monde",
+"dom": "lemonde.fr",
+"lg": "fr",
+"url": "https://www.lemonde.fr/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "229929",
+"pays": "fr",
+"nom": "LCI",
+"dom": "tf1info.fr",
+"lg": "fr",
+"url": "https://www.tf1info.fr/sitemap-n.xml",
+"plan": true
+},
+{
+"id": "755823",
+"pays": "fr",
+"nom": "franceinfo",
+"dom": "franceinfo.fr",
+"lg": "fr",
+"url": "https://www.franceinfo.fr/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "62191",
+"pays": "fr",
+"nom": "Europe 1",
+"dom": "europe1.fr",
+"lg": "fr",
+"url": "https://www.europe1.fr/googlenews.xml",
+"plan": true
+},
+{
+"id": "2750",
+"pays": "fr",
+"nom": "Courrier international",
+"dom": "courrierinternational.com",
+"lg": "fr",
+"url": "https://www.courrierinternational.com/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "53030",
+"pays": "fr",
+"nom": "La Dépêche du Midi",
+"dom": "ladepeche.fr",
+"lg": "fr",
+"url": "https://www.ladepeche.fr/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "2385",
+"pays": "fr",
+"nom": "Le Figaro",
+"dom": "lefigaro.fr",
+"lg": "fr",
+"url": "https://www.lefigaro.fr/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "62196",
+"pays": "fr",
+"nom": "RTL",
+"dom": "rtl.fr",
+"lg": "fr",
+"url": "https://www.rtl.fr/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "2753",
+"pays": "fr",
+"nom": "La Croix",
+"dom": "la-croix.com",
+"lg": "fr",
+"url": "https://www.la-croix.com/feeds/sitemaps/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "70515",
+"pays": "fr",
+"nom": "Le Journal du Dimanche",
+"dom": "lejdd.fr",
+"lg": "fr",
+"url": "https://www.lejdd.fr/sitemap/news.xml",
+"plan": true
+},
+{
+"id": "4729",
+"pays": "fr",
+"nom": "La Tribune",
+"dom": "latribune.fr",
+"lg": "fr",
+"url": "https://www.latribune.fr/sitemaps/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "2763",
+"pays": "fr",
+"nom": "Le Point",
+"dom": "lepoint.fr",
+"lg": "fr",
+"url": "https://www.lepoint.fr/arc/outboundfeeds/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "48723",
+"pays": "fr",
+"nom": "Challenges",
+"dom": "challenges.fr",
+"lg": "fr",
+"url": "https://www.challenges.fr/sitemap.news.xml",
+"plan": true
+},
+{
+"id": "2766",
+"pays": "fr",
+"nom": "L'Express",
+"dom": "lexpress.fr",
+"lg": "fr",
+"url": "https://www.lexpress.fr/arc/outboundfeeds/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "2485",
+"pays": "fr",
+"nom": "Sud Ouest",
+"dom": "sudouest.fr",
+"lg": "fr",
+"url": "https://www.sudouest.fr/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "27746",
+"pays": "fr",
+"nom": "20 Minutes",
+"dom": "20minutes.fr",
+"lg": "fr",
+"url": "https://www.20minutes.fr/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "128733",
+"pays": "fr",
+"nom": "BFM TV",
+"dom": "bfmtv.com",
+"lg": "fr",
+"url": "https://www.bfmtv.com/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "2387",
+"pays": "fr",
+"nom": "Libération",
+"dom": "liberation.fr",
+"lg": "fr",
+"url": "https://www.liberation.fr/arc/outboundfeeds/sitemap_news.xml?outputType=xml",
+"plan": true
+},
+{
+"id": "59397",
+"pays": "fr",
+"nom": "L'Humanité",
+"dom": "humanite.fr",
+"lg": "fr",
+"url": "https://www.humanite.fr/news.xml",
+"plan": true
+},
+{
+"id": "210431",
+"pays": "fr",
+"nom": "L'Opinion",
+"dom": "lopinion.fr",
+"lg": "fr",
+"url": "https://www.lopinion.fr/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "3353",
+"pays": "gb",
+"nom": "Daily Mail",
+"dom": "dailymail.co.uk",
+"lg": "en",
+"url": "https://www.dailymail.com/google-news-sitemap1.xml",
+"plan": true
+},
+{
+"id": "370",
+"pays": "gb",
+"nom": "The Independent",
+"dom": "independent.co.uk",
+"lg": "en",
+"url": "https://www.independent.co.uk/sitemaps/googlenews",
+"plan": true
+},
+{
+"id": "210",
+"pays": "gb",
+"nom": "The Guardian",
+"dom": "theguardian.com",
+"lg": "en",
+"url": "http://www.theguardian.com/sitemaps/news.xml",
+"plan": true
+},
+{
+"id": "98961",
+"pays": "gb",
+"nom": "The Telegraph",
+"dom": "telegraph.co.uk",
+"lg": "en",
+"url": "https://www.telegraph.co.uk/custom/daily-news/sitemap.xml",
+"plan": true
+},
+{
+"id": "349",
+"pays": "gb",
+"nom": "Daily Express",
+"dom": "express.co.uk",
+"lg": "en",
+"url": "https://www.express.co.uk/googlenews.xml",
+"plan": true
+},
+{
+"id": "426005",
+"pays": "gb",
+"nom": "BBC",
+"dom": "bbc.com",
+"lg": "en",
+"url": "https://www.bbc.com/sitemaps/https-sitemap-com-mundo-news-1.xml",
+"plan": true
+},
+{
+"id": "353",
+"pays": "gb",
+"nom": "Evening Standard",
+"dom": "standard.co.uk",
+"lg": "en",
+"url": "https://www.standard.co.uk/sitemaps/googlenews",
+"plan": true
+},
+{
+"id": "98",
+"pays": "gb",
+"nom": "Financial Times",
+"dom": "ft.com",
+"lg": "en",
+"url": "https://www.ft.com/sitemaps/news.xml",
+"plan": true
+},
+{
+"id": "220",
+"pays": "gb",
+"nom": "The Mirror",
+"dom": "mirror.co.uk",
+"lg": "en",
+"url": "https://www.mirror.co.uk/map_news.xml",
+"plan": true
+},
+{
+"id": "357",
+"pays": "gb",
+"nom": "Metro",
+"dom": "metro.co.uk",
+"lg": "en",
+"url": "https://metro.co.uk/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "290788",
+"pays": "gb",
+"nom": "The i Paper",
+"dom": "inews.co.uk",
+"lg": "en",
+"url": "https://inews.co.uk/feed",
+"plan": false
+},
+{
+"id": "352",
+"pays": "gb",
+"nom": "The Economist",
+"dom": "economist.com",
+"lg": "en",
+"url": "https://www.economist.com/googlenews.xml",
+"plan": true
+},
+{
+"id": "1665",
+"pays": "gb",
+"nom": "The Spectator",
+"dom": "spectator.co.uk",
+"lg": "en",
+"url": "https://spectator.co.uk/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "128273",
+"pays": "id",
+"nom": "Antara",
+"dom": "antaranews.com",
+"lg": "id",
+"url": "https://www.antaranews.com/rss/terkini",
+"plan": false
+},
+{
+"id": "260739",
+"pays": "id",
+"nom": "CNN Indonesia",
+"dom": "cnnindonesia.com",
+"lg": "id",
+"url": "https://www.cnnindonesia.com/nasional/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "211713",
+"pays": "id",
+"nom": "Detik",
+"dom": "news.detik.com",
+"lg": "id",
+"url": "https://news.detik.com/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "30834",
+"pays": "id",
+"nom": "Republika",
+"dom": "republika.co.id",
+"lg": "id",
+"url": "https://republika.co.id/rss",
+"plan": false
+},
+{
+"id": "118561",
+"pays": "id",
+"nom": "Media Indonesia",
+"dom": "mediaindonesia.com",
+"lg": "id",
+"url": "https://mediaindonesia.com/sitemap-news-article-972.xml",
+"plan": true
+},
+{
+"id": "291564",
+"pays": "id",
+"nom": "Liputan6",
+"dom": "liputan6.com",
+"lg": "id",
+"url": "https://www.liputan6.com/news/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "315257",
+"pays": "id",
+"nom": "Kumparan",
+"dom": "kumparan.com",
+"lg": "id",
+"url": "https://kumparan.com/sitemap_channel_news.xml",
+"plan": true
+},
+{
+"id": "44792",
+"pays": "id",
+"nom": "Metro TV",
+"dom": "metrotvnews.com",
+"lg": "id",
+"url": "https://www.metrotvnews.com/sitemap/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "39351",
+"pays": "id",
+"nom": "Kompas.com",
+"dom": "kompas.com",
+"lg": "id",
+"url": "https://www.kompas.com/sitemap-news-tren.xml",
+"plan": true
+},
+{
+"id": "30891",
+"pays": "id",
+"nom": "BeritaSatu",
+"dom": "beritasatu.com",
+"lg": "id",
+"url": "https://www.beritasatu.com/sitemap/nasional/news.xml",
+"plan": true
+},
+{
+"id": "348260",
+"pays": "id",
+"nom": "CNBC Indonesia",
+"dom": "cnbcindonesia.com",
+"lg": "id",
+"url": "https://www.cnbcindonesia.com/market/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "261439",
+"pays": "id",
+"nom": "Suara.com",
+"dom": "suara.com",
+"lg": "id",
+"url": "https://www.suara.com/news/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "194938",
+"pays": "id",
+"nom": "Merdeka.com",
+"dom": "merdeka.com",
+"lg": "id",
+"url": "https://www.merdeka.com/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "4390",
+"pays": "id",
+"nom": "The Jakarta Post",
+"dom": "thejakartapost.com",
+"lg": "en",
+"url": "https://www.thejakartapost.com/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "338133",
+"pays": "id",
+"nom": "Kompas.id",
+"dom": "kompas.id",
+"lg": "id",
+"url": "https://www.kompas.id/sitemap/news/tokoh.xml",
+"plan": true
+},
+{
+"id": "304958",
+"pays": "id",
+"nom": "Tirto",
+"dom": "tirto.id",
+"lg": "id",
+"url": "https://tirto.id/sitemap/r/google-discover",
+"plan": false
+},
+{
+"id": "267564",
+"pays": "id",
+"nom": "Katadata",
+"dom": "katadata.co.id",
+"lg": "id",
+"url": "https://katadata.co.id/sitemap/berita/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "333461",
+"pays": "in",
+"nom": "ThePrint",
+"dom": "theprint.in",
+"lg": "en",
+"url": "https://theprint.in/googlenews.xml",
+"plan": true
+},
+{
+"id": "36641",
+"pays": "in",
+"nom": "The Times of India",
+"dom": "timesofindia.indiatimes.com",
+"lg": "en",
+"url": "https://timesofindia.indiatimes.com/staticsitemap/toi/news/sitemap-today-1.xml",
+"plan": true
+},
+{
+"id": "333460",
+"pays": "in",
+"nom": "Republic World",
+"dom": "republicworld.com",
+"lg": "en",
+"url": "https://www.republicworld.com/sitemaps/sitemaps-news.xml",
+"plan": true
+},
+{
+"id": "305144",
+"pays": "in",
+"nom": "WION",
+"dom": "wionews.com",
+"lg": "en",
+"url": "https://www.wionews.com/sitemaps/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "806",
+"pays": "in",
+"nom": "Hindustan Times",
+"dom": "hindustantimes.com",
+"lg": "en",
+"url": "https://www.hindustantimes.com/telugu/sitemap/news.xml",
+"plan": true
+},
+{
+"id": "36764",
+"pays": "in",
+"nom": "The Economic Times",
+"dom": "economictimes.indiatimes.com",
+"lg": "en",
+"url": "https://economictimes.indiatimes.com/etstatic/sitemaps/et/news/sitemap-today.xml",
+"plan": true
+},
+{
+"id": "30913",
+"pays": "in",
+"nom": "The Hindu",
+"dom": "thehindu.com",
+"lg": "en",
+"url": "https://www.thehindu.com/sitemap/googlenews/all/all.xml",
+"plan": true
+},
+{
+"id": "515",
+"pays": "in",
+"nom": "Deccan Herald",
+"dom": "deccanherald.com",
+"lg": "en",
+"url": "https://www.deccanherald.com/news_sitemap.xml",
+"plan": true
+},
+{
+"id": "80437",
+"pays": "in",
+"nom": "The New Indian Express",
+"dom": "newindianexpress.com",
+"lg": "en",
+"url": "https://www.newindianexpress.com/news_sitemap.xml",
+"plan": true
+},
+{
+"id": "719",
+"pays": "in",
+"nom": "The Tribune",
+"dom": "tribuneindia.com",
+"lg": "en",
+"url": "https://www.tribuneindia.com/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "63173",
+"pays": "in",
+"nom": "Navbharat Times",
+"dom": "navbharattimes.indiatimes.com",
+"lg": "hi",
+"url": "https://navbharattimes.indiatimes.com/staticsitemap/nbt/news/sitemap-48hours.xml",
+"plan": true
+},
+{
+"id": "17358",
+"pays": "in",
+"nom": "Outlook India",
+"dom": "outlookindia.com",
+"lg": "en",
+"url": "https://www.outlookindia.com/oisitemap-news.xml",
+"plan": true
+},
+{
+"id": "559",
+"pays": "in",
+"nom": "The Indian Express",
+"dom": "indianexpress.com",
+"lg": "en",
+"url": "https://indianexpress.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "60933",
+"pays": "in",
+"nom": "Amar Ujala",
+"dom": "amarujala.com",
+"lg": "hi",
+"url": "https://www.amarujala.com/sitemap-news-v1.xml",
+"plan": true
+},
+{
+"id": "179693",
+"pays": "in",
+"nom": "Dainik Jagran",
+"dom": "jagran.com",
+"lg": "hi",
+"url": "https://www.jagran.com/all-news-sitemap.xml",
+"plan": true
+},
+{
+"id": "131961",
+"pays": "in",
+"nom": "Live Hindustan",
+"dom": "livehindustan.com",
+"lg": "hi",
+"url": "https://www.livehindustan.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "63250",
+"pays": "in",
+"nom": "Mint",
+"dom": "livemint.com",
+"lg": "en",
+"url": "https://www.livemint.com/sitemap/yesterday.xml",
+"plan": true
+},
+{
+"id": "155726",
+"pays": "in",
+"nom": "Aaj Tak",
+"dom": "aajtak.in",
+"lg": "hi",
+"url": "https://www.aajtak.in/rssfeeds/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "63171",
+"pays": "in",
+"nom": "Dainik Bhaskar",
+"dom": "bhaskar.com",
+"lg": "hi",
+"url": "https://www.bhaskar.com/sitemaps-v1--sitemap-google-news-1.xml",
+"plan": true
+},
+{
+"id": "387097",
+"pays": "in",
+"nom": "The Financial Express",
+"dom": "financialexpress.com",
+"lg": "en",
+"url": "https://www.financialexpress.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "393642",
+"pays": "in",
+"nom": "India Today",
+"dom": "indiatoday.in",
+"lg": "en",
+"url": "https://www.indiatoday.in/news-it-sitemap.xml",
+"plan": true
+},
+{
+"id": "284286",
+"pays": "in",
+"nom": "The Wire",
+"dom": "thewire.in",
+"lg": "en",
+"url": "https://www.thewire.in/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "134643",
+"pays": "in",
+"nom": "Patrika",
+"dom": "patrika.com",
+"lg": "hi",
+"url": "https://www.patrika.com/google-news-sitemap-v1.xml",
+"plan": true
+},
+{
+"id": "266367",
+"pays": "in",
+"nom": "Scroll.in",
+"dom": "scroll.in",
+"lg": "en",
+"url": "https://scroll.in/sitemap/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "287453",
+"pays": "in",
+"nom": "Jansatta",
+"dom": "jansatta.com",
+"lg": "hi",
+"url": "https://www.jansatta.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "107554",
+"pays": "in",
+"nom": "Loksatta",
+"dom": "loksatta.com",
+"lg": "mr",
+"url": "https://www.loksatta.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "4925",
+"pays": "it",
+"nom": "ANSA",
+"dom": "ansa.it",
+"lg": "it",
+"url": "https://www.ansa.it/rss.xml",
+"plan": false
+},
+{
+"id": "20201",
+"pays": "it",
+"nom": "Il Messaggero",
+"dom": "ilmessaggero.it",
+"lg": "it",
+"url": "https://www.ilmessaggero.it/?sez=XML&p=MapNews",
+"plan": true
+},
+{
+"id": "19908",
+"pays": "it",
+"nom": "Il Tempo",
+"dom": "iltempo.it",
+"lg": "it",
+"url": "https://www.iltempo.it/arc/outboundfeeds/sitemap-news/2026-12-29/",
+"plan": true
+},
+{
+"id": "46510",
+"pays": "it",
+"nom": "Il Mattino",
+"dom": "ilmattino.it",
+"lg": "it",
+"url": "https://www.ilmattino.it/?sez=XML&p=MapNews",
+"plan": true
+},
+{
+"id": "4204",
+"pays": "it",
+"nom": "la Repubblica",
+"dom": "repubblica.it",
+"lg": "it",
+"url": "https://www.repubblica.it/sitemap-n.xml",
+"plan": true
+},
+{
+"id": "183618",
+"pays": "it",
+"nom": "Il Fatto Quotidiano",
+"dom": "ilfattoquotidiano.it",
+"lg": "it",
+"url": "https://www.ilfattoquotidiano.it/feed/",
+"plan": false
+},
+{
+"id": "186999",
+"pays": "it",
+"nom": "TGCOM24",
+"dom": "tgcom24.mediaset.it",
+"lg": "it",
+"url": "https://www.tgcom24.mediaset.it/sitemap/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "36728",
+"pays": "it",
+"nom": "Adnkronos",
+"dom": "adnkronos.com",
+"lg": "it",
+"url": "https://www.adnkronos.com/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "4205",
+"pays": "it",
+"nom": "La Stampa",
+"dom": "lastampa.it",
+"lg": "it",
+"url": "https://www.lastampa.it/sitemap-n.xml",
+"plan": true
+},
+{
+"id": "46501",
+"pays": "it",
+"nom": "Il Giornale",
+"dom": "ilgiornale.it",
+"lg": "it",
+"url": "https://www.ilgiornale.it/arc/outboundfeeds/sitemap-news/latest/",
+"plan": true
+},
+{
+"id": "4201",
+"pays": "it",
+"nom": "Il Foglio",
+"dom": "ilfoglio.it",
+"lg": "it",
+"url": "https://www.ilfoglio.it/google-news-sitemap.xml",
+"plan": true
+},
+{
+"id": "433473",
+"pays": "it",
+"nom": "Rai News",
+"dom": "rainews.it",
+"lg": "it",
+"url": "https://www.rainews.it/sitemap.news.xml",
+"plan": true
+},
+{
+"id": "4210",
+"pays": "it",
+"nom": "Corriere della Sera",
+"dom": "corriere.it",
+"lg": "it",
+"url": "https://www.corriere.it/economia/chiedi-esperto/news/sitemap.xml",
+"plan": true
+},
+{
+"id": "71472",
+"pays": "it",
+"nom": "AGI",
+"dom": "agi.it",
+"lg": "it",
+"url": "https://www.agi.it/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "395154",
+"pays": "it",
+"nom": "Open",
+"dom": "open.online",
+"lg": "it",
+"url": "https://www.open.online/wp-content/uploads/sitemaps/www-open-online-sitemap-news.xml",
+"plan": true
+},
+{
+"id": "4197",
+"pays": "it",
+"nom": "Avvenire",
+"dom": "avvenire.it",
+"lg": "it",
+"url": "https://www.avvenire.it/google-news-sitemap.xml",
+"plan": true
+},
+{
+"id": "121352",
+"pays": "it",
+"nom": "Sky TG24",
+"dom": "tg24.sky.it",
+"lg": "it",
+"url": "https://tg24.sky.it/sitemap.gnews.xml",
+"plan": true
+},
+{
+"id": "236032",
+"pays": "it",
+"nom": "HuffPost Italia",
+"dom": "huffingtonpost.it",
+"lg": "it",
+"url": "https://www.huffingtonpost.it/sitemap-n.xml",
+"plan": true
+},
+{
+"id": "52978",
+"pays": "it",
+"nom": "Il Manifesto",
+"dom": "ilmanifesto.it",
+"lg": "it",
+"url": "https://cms.ilmanifesto.it/feed",
+"plan": false
+},
+{
+"id": "179844",
+"pays": "it",
+"nom": "Il Post",
+"dom": "ilpost.it",
+"lg": "it",
+"url": "https://www.ilpost.it/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "38281",
+"pays": "jp",
+"nom": "Jiji Press",
+"dom": "jiji.com",
+"lg": "ja",
+"url": "https://www.jiji.com/rss/ranking.rdf",
+"plan": false
+},
+{
+"id": "32331",
+"pays": "jp",
+"nom": "Tokyo Shimbun",
+"dom": "tokyo-np.co.jp",
+"lg": "ja",
+"url": "https://www.tokyo-np.co.jp/sitemap_tokyo.xml",
+"plan": true
+},
+{
+"id": "32780",
+"pays": "jp",
+"nom": "Yomiuri Shimbun",
+"dom": "yomiuri.co.jp",
+"lg": "ja",
+"url": "https://www.yomiuri.co.jp/sitemap-news-latest.xml",
+"plan": true
+},
+{
+"id": "101769",
+"pays": "jp",
+"nom": "FNN",
+"dom": "fnn.jp",
+"lg": "ja",
+"url": "https://www.fnn.jp/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "96356",
+"pays": "jp",
+"nom": "NTV News",
+"dom": "news.ntv.co.jp",
+"lg": "ja",
+"url": "https://news.ntv.co.jp/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "48959",
+"pays": "jp",
+"nom": "Kyodo News",
+"dom": "b.kyodo.co.jp",
+"lg": "ja",
+"url": "https://b.kyodo.co.jp/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "129976",
+"pays": "ke",
+"nom": "The Standard",
+"dom": "standardmedia.co.ke",
+"lg": "en",
+"url": "https://www.standardmedia.co.ke/sitemaps/googlenews.php",
+"plan": true
+},
+{
+"id": "97458",
+"pays": "ke",
+"nom": "Daily Nation",
+"dom": "nation.africa",
+"lg": "en",
+"url": "https://nation.africa/kenya/sitemap.xml",
+"plan": true
+},
+{
+"id": "434007",
+"pays": "ke",
+"nom": "Citizen Digital",
+"dom": "citizen.digital",
+"lg": "en",
+"url": "https://citizen.digital/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "308409",
+"pays": "ke",
+"nom": "Tuko",
+"dom": "tuko.co.ke",
+"lg": "en",
+"url": "https://www.tuko.co.ke/tuko/sitemap/www/news.xml",
+"plan": true
+},
+{
+"id": "105245",
+"pays": "ke",
+"nom": "The East African",
+"dom": "theeastafrican.co.ke",
+"lg": "en",
+"url": "https://www.theeastafrican.co.ke/tea/sitemap.xml",
+"plan": true
+},
+{
+"id": "96845",
+"pays": "ke",
+"nom": "Capital FM",
+"dom": "capitalfm.co.ke",
+"lg": "en",
+"url": "https://capitalfm.africa/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "60465",
+"pays": "ke",
+"nom": "KBC",
+"dom": "kbc.co.ke",
+"lg": "en",
+"url": "https://www.kbc.co.ke/feed/",
+"plan": false
+},
+{
+"id": "380959",
+"pays": "ke",
+"nom": "Kenyans.co.ke",
+"dom": "kenyans.co.ke",
+"lg": "en",
+"url": "https://www.kenyans.co.ke/feeds/news",
+"plan": false
+},
+{
+"id": "483893",
+"pays": "ke",
+"nom": "The Kenya Times",
+"dom": "thekenyatimes.com",
+"lg": "en",
+"url": "https://thekenyatimes.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "142454",
+"pays": "ke",
+"nom": "Business Daily",
+"dom": "businessdailyafrica.com",
+"lg": "en",
+"url": "https://www.businessdailyafrica.com/bd/sitemap.xml",
+"plan": true
+},
+{
+"id": "105596",
+"pays": "ke",
+"nom": "Kenya News Agency",
+"dom": "kenyanews.go.ke",
+"lg": "en",
+"url": "https://www.kenyanews.go.ke/feed/",
+"plan": false
+},
+{
+"id": "760901",
+"pays": "ke",
+"nom": "K24",
+"dom": "k24.digital",
+"lg": "en",
+"url": "https://k24.digital/newssitemap.xml",
+"plan": true
+},
+{
+"id": "417359",
+"pays": "ke",
+"nom": "Taifa Leo",
+"dom": "taifaleo.nation.co.ke",
+"lg": "sw",
+"url": "https://taifaleo.nation.co.ke/feed/",
+"plan": false
+},
+{
+"id": "33109",
+"pays": "kr",
+"nom": "Yonhap",
+"dom": "sp.yna.co.kr",
+"lg": "es",
+"url": "https://sp.yna.co.kr/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "36392",
+"pays": "kr",
+"nom": "Newsis",
+"dom": "newsis.com",
+"lg": "ko",
+"url": "https://www.newsis.com/newsis_news_google.xml",
+"plan": true
+},
+{
+"id": "226905",
+"pays": "kr",
+"nom": "News1",
+"dom": "news1.kr",
+"lg": "ko",
+"url": "https://www.news1.kr/api/feeds/news-sitemap/section/latest/",
+"plan": true
+},
+{
+"id": "41413",
+"pays": "kr",
+"nom": "KBS",
+"dom": "world.kbs.co.kr",
+"lg": "fr",
+"url": "https://world.kbs.co.kr/service/xml/sitemap_arabic_news.xml",
+"plan": true
+},
+{
+"id": "32686",
+"pays": "kr",
+"nom": "Maeil Business",
+"dom": "mk.co.kr",
+"lg": "ko",
+"url": "https://www.mk.co.kr/sitemap/latest-articles/",
+"plan": true
+},
+{
+"id": "121763",
+"pays": "kr",
+"nom": "SBS",
+"dom": "news.sbs.co.kr",
+"lg": "ko",
+"url": "https://news.sbs.co.kr/news/sitemap.do",
+"plan": true
+},
+{
+"id": "46988",
+"pays": "kr",
+"nom": "The Korea Times",
+"dom": "koreatimes.co.kr",
+"lg": "en",
+"url": "https://www.koreatimes.co.kr/sitemap/news.xml",
+"plan": true
+},
+{
+"id": "1803",
+"pays": "kr",
+"nom": "The Korea Herald",
+"dom": "koreaherald.com",
+"lg": "en",
+"url": "https://www.koreaherald.com/sitemap/latest-articles",
+"plan": true
+},
+{
+"id": "32931",
+"pays": "kr",
+"nom": "Chosun Ilbo",
+"dom": "chosun.com",
+"lg": "en",
+"url": "https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
+"plan": true
+},
+{
+"id": "72945",
+"pays": "kr",
+"nom": "Dong-A Ilbo",
+"dom": "donga.com",
+"lg": "ko",
+"url": "https://www.donga.com/sitemap/donga-newsmap.xml",
+"plan": true
+},
+{
+"id": "58405",
+"pays": "kr",
+"nom": "Kyunghyang Shinmun",
+"dom": "khan.co.kr",
+"lg": "ko",
+"url": "https://www.khan.co.kr/sitemap/latest-articles.xml",
+"plan": true
+},
+{
+"id": "252059",
+"pays": "kr",
+"nom": "Hankook Ilbo",
+"dom": "hankookilbo.com",
+"lg": "ko",
+"url": "https://www.hankookilbo.com/sitemap/latest-articles",
+"plan": true
+},
+{
+"id": "33111",
+"pays": "kr",
+"nom": "Hankyoreh",
+"dom": "hani.co.kr",
+"lg": "ko",
+"url": "https://www.hani.co.kr/sitemap/latest-articles",
+"plan": true
+},
+{
+"id": "66052",
+"pays": "kr",
+"nom": "Nocut News",
+"dom": "nocutnews.co.kr",
+"lg": "ko",
+"url": "https://www.nocutnews.co.kr/sitemap.xml",
+"plan": true
+},
+{
+"id": "41449",
+"pays": "kr",
+"nom": "Segye Ilbo",
+"dom": "segye.com",
+"lg": "ko",
+"url": "https://www.segye.com/Articles/RSSList/segye_recent.xml",
+"plan": false
+},
+{
+"id": "41419",
+"pays": "kr",
+"nom": "Seoul Shinmun",
+"dom": "seoul.co.kr",
+"lg": "ko",
+"url": "https://www.seoul.co.kr/sitemap/sitemap_latestArticle",
+"plan": true
+},
+{
+"id": "90770",
+"pays": "kr",
+"nom": "Korea JoongAng Daily",
+"dom": "koreajoongangdaily.joins.com",
+"lg": "en",
+"url": "https://www.koreajoongangdaily.com/?lab_viewport=newssitemap",
+"plan": true
+},
+{
+"id": "258238",
+"pays": "kr",
+"nom": "Kookmin Ilbo",
+"dom": "news.kmib.co.kr",
+"lg": "ko",
+"url": "https://www.kmib.co.kr/rss/data/kmibRssAll.xml",
+"plan": false
+},
+{
+"id": "4549",
+"pays": "mx",
+"nom": "El Universal",
+"dom": "eluniversal.com.mx",
+"lg": "es",
+"url": "https://www.eluniversal.com.mx/arc/outboundfeeds/news/?outputType=xml",
+"plan": true
+},
+{
+"id": "19237",
+"pays": "mx",
+"nom": "La Jornada",
+"dom": "jornada.com.mx",
+"lg": "es",
+"url": "https://www.jornada.com.mx/services/feeds/rss/todas",
+"plan": false
+},
+{
+"id": "65259",
+"pays": "mx",
+"nom": "Milenio",
+"dom": "milenio.com",
+"lg": "es",
+"url": "https://www.milenio.com/sitemap/google-news/sitemap-google-news-current-1.xml",
+"plan": true
+},
+{
+"id": "51308",
+"pays": "mx",
+"nom": "Proceso",
+"dom": "proceso.com.mx",
+"lg": "es",
+"url": "https://www.proceso.com.mx/sitemaps/news.xml",
+"plan": true
+},
+{
+"id": "4552",
+"pays": "mx",
+"nom": "El Imparcial",
+"dom": "elimparcial.com",
+"lg": "es",
+"url": "https://www.elimparcial.com/arc/outboundfeeds/sitemap-news-48h/?outputType=xml",
+"plan": true
+},
+{
+"id": "257514",
+"pays": "mx",
+"nom": "Aristegui Noticias",
+"dom": "aristeguinoticias.com",
+"lg": "es",
+"url": "https://editorial.aristeguinoticias.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "215239",
+"pays": "mx",
+"nom": "Reforma",
+"dom": "reforma.com",
+"lg": "es",
+"url": "https://www.reforma.com/news_sitemap.xml",
+"plan": true
+},
+{
+"id": "62477",
+"pays": "mx",
+"nom": "El Informador",
+"dom": "informador.mx",
+"lg": "es",
+"url": "https://www.informador.mx/sitemaps/googlenews.xml",
+"plan": true
+},
+{
+"id": "4543",
+"pays": "mx",
+"nom": "Excélsior",
+"dom": "excelsior.com.mx",
+"lg": "es",
+"url": "https://www.excelsior.com.mx/sitemap-google-news.xml",
+"plan": true
+},
+{
+"id": "205305",
+"pays": "mx",
+"nom": "La Razón de México",
+"dom": "razon.com.mx",
+"lg": "es",
+"url": "https://www.razon.com.mx/arc/outboundfeeds/sitemap-news/latest/",
+"plan": true
+},
+{
+"id": "176178",
+"pays": "mx",
+"nom": "24 Horas",
+"dom": "24-horas.mx",
+"lg": "es",
+"url": "https://24-horas.mx/sitemap/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "4541",
+"pays": "mx",
+"nom": "La Crónica de Hoy",
+"dom": "cronica.com.mx",
+"lg": "es",
+"url": "https://www.cronica.com.mx/arc/outboundfeeds/sitemap-news/latest/",
+"plan": true
+},
+{
+"id": "322771",
+"pays": "mx",
+"nom": "El Heraldo de México",
+"dom": "heraldodemexico.com.mx",
+"lg": "es",
+"url": "https://heraldodemexico.com.mx/sitemaps/news.xml",
+"plan": true
+},
+{
+"id": "260463",
+"pays": "mx",
+"nom": "La Silla Rota",
+"dom": "lasillarota.com",
+"lg": "es",
+"url": "https://lasillarota.com/sitemaps/news.xml",
+"plan": true
+},
+{
+"id": "4544",
+"pays": "mx",
+"nom": "El Financiero",
+"dom": "elfinanciero.com.mx",
+"lg": "es",
+"url": "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml",
+"plan": false
+},
+{
+"id": "63183",
+"pays": "mx",
+"nom": "Expansión",
+"dom": "expansion.mx",
+"lg": "es",
+"url": "https://expansion.mx/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "434837",
+"pays": "ng",
+"nom": "Peoples Gazette",
+"dom": "gazettengr.com",
+"lg": "en",
+"url": "https://gazettengr.com/feed/",
+"plan": false
+},
+{
+"id": "20752",
+"pays": "ng",
+"nom": "The Punch",
+"dom": "punchng.com",
+"lg": "en",
+"url": "https://rss.punchng.com/v1/category/latest_news",
+"plan": false
+},
+{
+"id": "55982",
+"pays": "ng",
+"nom": "Vanguard",
+"dom": "vanguardngr.com",
+"lg": "en",
+"url": "https://www.vanguardngr.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "84099",
+"pays": "ng",
+"nom": "ThisDay",
+"dom": "thisdaylive.com",
+"lg": "en",
+"url": "https://www.thisdaylive.com/feed/",
+"plan": false
+},
+{
+"id": "57468",
+"pays": "ng",
+"nom": "The Nation",
+"dom": "thenationonlineng.net",
+"lg": "en",
+"url": "https://www.thenationonlineng.net/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "282805",
+"pays": "ng",
+"nom": "Nigerian Tribune",
+"dom": "tribuneonlineng.com",
+"lg": "en",
+"url": "https://www.tribuneonlineng.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "55992",
+"pays": "ng",
+"nom": "BusinessDay",
+"dom": "businessday.ng",
+"lg": "en",
+"url": "https://businessday.ng/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "154630",
+"pays": "ng",
+"nom": "Daily Trust",
+"dom": "dailytrust.com",
+"lg": "en",
+"url": "https://dailytrust.com/feed/",
+"plan": false
+},
+{
+"id": "226987",
+"pays": "ng",
+"nom": "Sahara Reporters",
+"dom": "saharareporters.com",
+"lg": "en",
+"url": "https://saharareporters.com/rss.xml",
+"plan": false
+},
+{
+"id": "98625",
+"pays": "ng",
+"nom": "Leadership",
+"dom": "leadership.ng",
+"lg": "en",
+"url": "https://leadership.ng/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "182789",
+"pays": "ng",
+"nom": "Daily Post",
+"dom": "dailypost.ng",
+"lg": "en",
+"url": "https://dailypost.ng/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "212268",
+"pays": "ng",
+"nom": "Premium Times",
+"dom": "premiumtimesng.com",
+"lg": "en",
+"url": "https://www.premiumtimesng.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "306741",
+"pays": "ng",
+"nom": "News Agency of Nigeria",
+"dom": "nannews.ng",
+"lg": "en",
+"url": "https://www.nannews.ng/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "769029",
+"pays": "ng",
+"nom": "The Sun (Nigeria)",
+"dom": "thesun.ng",
+"lg": "en",
+"url": "https://thesun.ng/feed/",
+"plan": false
+},
+{
+"id": "5142",
+"pays": "nl",
+"nom": "Nederlands Dagblad",
+"dom": "nd.nl",
+"lg": "nl",
+"url": "https://www.nd.nl/xmlsitemap",
+"plan": true
+},
+{
+"id": "344166",
+"pays": "nl",
+"nom": "Reformatorisch Dagblad",
+"dom": "rd.nl",
+"lg": "nl",
+"url": "https://www.rd.nl/sitemap/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "27765",
+"pays": "nl",
+"nom": "NOS",
+"dom": "nos.nl",
+"lg": "nl",
+"url": "https://nos.nl/sitemap/news.xml",
+"plan": true
+},
+{
+"id": "29084",
+"pays": "nl",
+"nom": "BNR Nieuwsradio",
+"dom": "bnr.nl",
+"lg": "nl",
+"url": "https://www.bnr.nl/sitemap/sitemap_google_news.xml",
+"plan": true
+},
+{
+"id": "5134",
+"pays": "nl",
+"nom": "Trouw",
+"dom": "trouw.nl",
+"lg": "nl",
+"url": "https://www.trouw.nl/sitemaps/news.xml",
+"plan": true
+},
+{
+"id": "19481",
+"pays": "nl",
+"nom": "Het Financieele Dagblad",
+"dom": "fd.nl",
+"lg": "nl",
+"url": "https://fd.nl/sitemap/sitemap_google_news.xml",
+"plan": true
+},
+{
+"id": "28639",
+"pays": "ru",
+"nom": "Regnum",
+"dom": "regnum.ru",
+"lg": "ru",
+"url": "https://regnum.ru/sitemap/news/2000-01.xml",
+"plan": true
+},
+{
+"id": "32842",
+"pays": "ru",
+"nom": "Vzglyad",
+"dom": "vz.ru",
+"lg": "ru",
+"url": "https://vz.ru/rss.xml",
+"plan": false
+},
+{
+"id": "5256",
+"pays": "ru",
+"nom": "Kommersant",
+"dom": "kommersant.ru",
+"lg": "ru",
+"url": "https://www.kommersant.ru/sitemaps/sitemap_news.xml",
+"plan": true
+},
+{
+"id": "138904",
+"pays": "ru",
+"nom": "Life.ru",
+"dom": "life.ru",
+"lg": "ru",
+"url": "https://life.ru/rss",
+"plan": false
+},
+{
+"id": "28671",
+"pays": "ru",
+"nom": "Argumenty i Fakty",
+"dom": "aif.ru",
+"lg": "ru",
+"url": "https://aif.ru/google_sitemap_news.xml",
+"plan": true
+},
+{
+"id": "20045",
+"pays": "ru",
+"nom": "Interfax",
+"dom": "interfax.ru",
+"lg": "ru",
+"url": "https://www.interfax.ru/rss",
+"plan": false
+},
+{
+"id": "32729",
+"pays": "ru",
+"nom": "Vedomosti",
+"dom": "vedomosti.ru",
+"lg": "ru",
+"url": "https://www.vedomosti.ru/rss/articles",
+"plan": false
+},
+{
+"id": "33434",
+"pays": "ru",
+"nom": "Nezavisimaya Gazeta",
+"dom": "ng.ru",
+"lg": "ru",
+"url": "https://www.ng.ru/rss/",
+"plan": false
+},
+{
+"id": "287150",
+"pays": "ru",
+"nom": "Meduza",
+"dom": "meduza.io",
+"lg": "ru",
+"url": "https://meduza.io/rss/all",
+"plan": false
+},
+{
+"id": "34343",
+"pays": "ru",
+"nom": "Fontanka",
+"dom": "fontanka.ru",
+"lg": "ru",
+"url": "https://www.fontanka.ru/rss-feeds/rss.xml",
+"plan": false
+},
+{
+"id": "5023",
+"pays": "ru",
+"nom": "The Moscow Times",
+"dom": "themoscowtimes.com",
+"lg": "en",
+"url": "https://www.themoscowtimes.com/news-sitemap-1.xml",
+"plan": true
+},
+{
+"id": "33733",
+"pays": "ru",
+"nom": "Novaya Gazeta",
+"dom": "novayagazeta.ru",
+"lg": "ru",
+"url": "https://novayagazeta.ru/feed/rss",
+"plan": false
+},
+{
+"id": "4917",
+"pays": "sa",
+"nom": "Arab News",
+"dom": "arabnews.com",
+"lg": "en",
+"url": "https://www.arabnews.com/googlenews.xml",
+"plan": true
+},
+{
+"id": "79008",
+"pays": "sa",
+"nom": "Asharq Al-Awsat",
+"dom": "aawsat.com",
+"lg": "ar",
+"url": "https://aawsat.com/googlenews.xml",
+"plan": true
+},
+{
+"id": "42433",
+"pays": "sa",
+"nom": "Saudi Gazette",
+"dom": "saudigazette.com.sa",
+"lg": "en",
+"url": "https://saudigazette.com.sa/sitemaps/news_sitemap.xml",
+"plan": true
+},
+{
+"id": "43031",
+"pays": "sa",
+"nom": "Al Arabiya",
+"dom": "alarabiya.net",
+"lg": "ar",
+"url": "https://www.alarabiya.net/ar-news-sitemap.xml",
+"plan": true
+},
+{
+"id": "71973",
+"pays": "sa",
+"nom": "Al Madina",
+"dom": "al-madina.com",
+"lg": "ar",
+"url": "https://www.al-madina.com/sitemaps/newsSitemap.xml",
+"plan": true
+},
+{
+"id": "438771",
+"pays": "sa",
+"nom": "Independent Arabia",
+"dom": "independentarabia.com",
+"lg": "ar",
+"url": "https://independentarabia.com/googlenews.xml",
+"plan": true
+},
+{
+"id": "74245",
+"pays": "sa",
+"nom": "Sabq",
+"dom": "sabq.org",
+"lg": "ar",
+"url": "https://sabq.org/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "42410",
+"pays": "sa",
+"nom": "Okaz",
+"dom": "okaz.com.sa",
+"lg": "ar",
+"url": "https://www.okaz.com.sa/sitemaps/news_sitemap.xml",
+"plan": true
+},
+{
+"id": "61916",
+"pays": "sa",
+"nom": "Al Eqtisadiah",
+"dom": "aleqt.com",
+"lg": "ar",
+"url": "https://www.aleqt.com/googlenews.xml",
+"plan": true
+},
+{
+"id": "236892",
+"pays": "sa",
+"nom": "Makkah",
+"dom": "makkahnewspaper.com",
+"lg": "ar",
+"url": "https://makkahnewspaper.com/sitemaps/newsSitemap.xml",
+"plan": true
+},
+{
+"id": "42352",
+"pays": "sa",
+"nom": "Al Watan",
+"dom": "alwatan.com.sa",
+"lg": "ar",
+"url": "https://www.alwatan.com.sa/rss.xml",
+"plan": false
+},
+{
+"id": "47385",
+"pays": "tr",
+"nom": "Anadolu Ajansı",
+"dom": "aa.com.tr",
+"lg": "tr",
+"url": "https://www.aa.com.tr/tr/SiteMap/News",
+"plan": true
+},
+{
+"id": "275771",
+"pays": "tr",
+"nom": "TRT Haber",
+"dom": "trthaber.com",
+"lg": "tr",
+"url": "https://www.trthaber.com/sitemap_haber.xml",
+"plan": true
+},
+{
+"id": "47185",
+"pays": "tr",
+"nom": "Habertürk",
+"dom": "haberturk.com",
+"lg": "tr",
+"url": "https://www.haberturk.com/sitemap_google_news.xml",
+"plan": true
+},
+{
+"id": "47073",
+"pays": "tr",
+"nom": "Haber7",
+"dom": "haber7.com",
+"lg": "tr",
+"url": "https://www.haber7.com/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "100712",
+"pays": "tr",
+"nom": "Yeni Şafak",
+"dom": "yenisafak.com",
+"lg": "tr",
+"url": "https://www.yenisafak.com/sitemap/news-sitemap",
+"plan": true
+},
+{
+"id": "286991",
+"pays": "tr",
+"nom": "Karar",
+"dom": "karar.com",
+"lg": "tr",
+"url": "https://www.karar.com/service/rss.php",
+"plan": false
+},
+{
+"id": "5955",
+"pays": "tr",
+"nom": "Sabah",
+"dom": "sabah.com.tr",
+"lg": "tr",
+"url": "https://www.sabah.com.tr/sitemap/news.xml",
+"plan": true
+},
+{
+"id": "206568",
+"pays": "tr",
+"nom": "Sözcü",
+"dom": "sozcu.com.tr",
+"lg": "tr",
+"url": "https://www.sozcu.com.tr/feeds/sitemapgooglenews",
+"plan": true
+},
+{
+"id": "101488",
+"pays": "tr",
+"nom": "NTV",
+"dom": "ntv.com.tr",
+"lg": "tr",
+"url": "https://www.ntv.com.tr/sitemaps/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "5958",
+"pays": "tr",
+"nom": "Hürriyet Daily News",
+"dom": "hurriyetdailynews.com",
+"lg": "en",
+"url": "https://www.hurriyetdailynews.com/sitemaps/newssitemap.xml",
+"plan": true
+},
+{
+"id": "105153",
+"pays": "tr",
+"nom": "Cumhuriyet",
+"dom": "cumhuriyet.com.tr",
+"lg": "tr",
+"url": "https://www.cumhuriyet.com.tr/sitemaps/news.xml",
+"plan": true
+},
+{
+"id": "151954",
+"pays": "tr",
+"nom": "BirGün",
+"dom": "birgun.net",
+"lg": "tr",
+"url": "https://www.birgun.net/sitemap/makaleler",
+"plan": true
+},
+{
+"id": "47004",
+"pays": "tr",
+"nom": "Evrensel",
+"dom": "evrensel.net",
+"lg": "tr",
+"url": "https://www.evrensel.net/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "4463",
+"pays": "tr",
+"nom": "Dünya",
+"dom": "dunya.com",
+"lg": "tr",
+"url": "https://www.dunya.com/export/newsmap",
+"plan": true
+},
+{
+"id": "46998",
+"pays": "tr",
+"nom": "Türkiye",
+"dom": "turkiyegazetesi.com.tr",
+"lg": "tr",
+"url": "https://www.turkiyegazetesi.com.tr/sitemap/google-news-sitemap",
+"plan": true
+},
+{
+"id": "247212",
+"pays": "tr",
+"nom": "Diken",
+"dom": "diken.com.tr",
+"lg": "tr",
+"url": "https://www.diken.com.tr/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "201956",
+"pays": "us",
+"nom": "Associated Press",
+"dom": "apnews.com",
+"lg": "es",
+"url": "https://apnews.com/news-sitemap-content.xml",
+"plan": true
+},
+{
+"id": "39757",
+"pays": "us",
+"nom": "Breitbart",
+"dom": "breitbart.com",
+"lg": "en",
+"url": "https://www.breitbart.com/news_sitemap.xml",
+"plan": true
+},
+{
+"id": "4850",
+"pays": "us",
+"nom": "Los Angeles Times",
+"dom": "latimes.com",
+"lg": "es",
+"url": "https://www.latimes.com/news-sitemap-content.xml",
+"plan": true
+},
+{
+"id": "4168",
+"pays": "us",
+"nom": "The New York Times",
+"dom": "nytimes.com",
+"lg": "es",
+"url": "https://www.nytimes.com/sitemaps/new/news.xml.gz",
+"plan": true
+},
+{
+"id": "1153",
+"pays": "us",
+"nom": "ABC News",
+"dom": "abcnews.go.com",
+"lg": "en",
+"url": "https://abcnews.go.com/xmlLatestStories",
+"plan": true
+},
+{
+"id": "1154",
+"pays": "us",
+"nom": "Fox News",
+"dom": "foxnews.com",
+"lg": "en",
+"url": "https://www.foxnews.com/sitemap.xml?type=news",
+"plan": true
+},
+{
+"id": "20",
+"pays": "us",
+"nom": "Bloomberg",
+"dom": "bloomberg.com",
+"lg": "en",
+"url": "https://www.bloomberg.com/sitemaps/news/latest.xml",
+"plan": true
+},
+{
+"id": "90324",
+"pays": "us",
+"nom": "The Hill",
+"dom": "thehill.com",
+"lg": "en",
+"url": "https://thehill.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "2134",
+"pays": "us",
+"nom": "CBS News",
+"dom": "cbsnews.com",
+"lg": "en",
+"url": "https://www.cbsnews.com/xml-sitemap/news.xml",
+"plan": true
+},
+{
+"id": "4974",
+"pays": "us",
+"nom": "New York Post",
+"dom": "nypost.com",
+"lg": "en",
+"url": "https://nypost.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "18",
+"pays": "us",
+"nom": "CNN",
+"dom": "cnn.com",
+"lg": "en",
+"url": "https://www.cnn.com/sitemap/news.xml",
+"plan": true
+},
+{
+"id": "73610",
+"pays": "us",
+"nom": "NBC News",
+"dom": "nbcnews.com",
+"lg": "en",
+"url": "https://www.nbcnews.com/sitemap/nbcnews/sitemap-news",
+"plan": true
+},
+{
+"id": "922",
+"pays": "us",
+"nom": "Newsweek",
+"dom": "newsweek.com",
+"lg": "en",
+"url": "https://www.newsweek.com/googlenews.xml",
+"plan": true
+},
+{
+"id": "20191",
+"pays": "us",
+"nom": "The Wall Street Journal",
+"dom": "wsj.com",
+"lg": "en",
+"url": "https://www.wsj.com/wsjsitemaps/wsj_google_news.xml",
+"plan": true
+},
+{
+"id": "21199",
+"pays": "us",
+"nom": "La Opinión",
+"dom": "laopinion.com",
+"lg": "es",
+"url": "https://laopinion.com/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "311660",
+"pays": "us",
+"nom": "Axios",
+"dom": "axios.com",
+"lg": "en",
+"url": "https://www.axios.com/sitemaps/news.xml",
+"plan": true
+},
+{
+"id": "177313",
+"pays": "us",
+"nom": "El Diario NY",
+"dom": "eldiariony.com",
+"lg": "es",
+"url": "https://eldiariony.com/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "107770",
+"pays": "us",
+"nom": "Telemundo",
+"dom": "telemundo.com",
+"lg": "es",
+"url": "https://www.telemundo.com/sitemap/telemundo/sitemap-news",
+"plan": true
+},
+{
+"id": "80597",
+"pays": "us",
+"nom": "Politico",
+"dom": "politico.com",
+"lg": "en",
+"url": "https://www.politico.com/news-sitemap-content.xml",
+"plan": true
+},
+{
+"id": "923",
+"pays": "us",
+"nom": "Time",
+"dom": "time.com",
+"lg": "en",
+"url": "https://time.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "755742",
+"pays": "us",
+"nom": "Univision",
+"dom": "univision.com",
+"lg": "es",
+"url": "https://www.univision.com/feed-sitemap/google-news",
+"plan": true
+},
+{
+"id": "6364",
+"pays": "za",
+"nom": "News24",
+"dom": "news24.com",
+"lg": "en",
+"url": "https://www.news24.com/arc/outboundfeeds/sitemap-news/latest/",
+"plan": true
+},
+{
+"id": "196874",
+"pays": "za",
+"nom": "eNCA",
+"dom": "enca.com",
+"lg": "en",
+"url": "https://www.enca.com/rss.xml",
+"plan": false
+},
+{
+"id": "3607",
+"pays": "za",
+"nom": "IOL",
+"dom": "iol.co.za",
+"lg": "en",
+"url": "https://iol.co.za/rss/",
+"plan": false
+},
+{
+"id": "144976",
+"pays": "za",
+"nom": "Daily Maverick",
+"dom": "dailymaverick.co.za",
+"lg": "en",
+"url": "https://www.dailymaverick.co.za/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "54370",
+"pays": "za",
+"nom": "The Citizen",
+"dom": "citizen.co.za",
+"lg": "en",
+"url": "https://www.citizen.co.za/feed/",
+"plan": false
+},
+{
+"id": "153662",
+"pays": "za",
+"nom": "BusinessLIVE",
+"dom": "businesslive.co.za",
+"lg": "en",
+"url": "https://www.businessday.co.za/arc/outboundfeeds/sitemap-news/latest/",
+"plan": true
+},
+{
+"id": "132686",
+"pays": "za",
+"nom": "The South African",
+"dom": "thesouthafrican.com",
+"lg": "en",
+"url": "https://www.thesouthafrican.com/news-sitemap.xml",
+"plan": true
+},
+{
+"id": "54090",
+"pays": "za",
+"nom": "Sowetan",
+"dom": "sowetanlive.co.za",
+"lg": "en",
+"url": "https://www.sowetan.co.za/arc/outboundfeeds/sitemap-news/2026-12-29/",
+"plan": true
+},
+{
+"id": "4060",
+"pays": "za",
+"nom": "Mail & Guardian",
+"dom": "mg.co.za",
+"lg": "en",
+"url": "https://mg.co.za/sitemap-news.xml",
+"plan": true
+},
+{
+"id": "265479",
+"pays": "za",
+"nom": "Maroela Media",
+"dom": "maroelamedia.co.za",
+"lg": "af",
+"url": "https://maroelamedia.co.za/news-sitemap.xml",
+"plan": true
+}
+]

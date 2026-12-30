@@ -1,0 +1,28 @@
+name: Chaque jour - parlements
+on:
+  schedule: [{cron: "42 4 * * *"}]
+  workflow_dispatch:
+    inputs:
+      chambres: {description: "Codes séparés par des espaces (vide : toutes)", required: false, default: ""}
+permissions: {contents: write, pages: write}
+concurrency: {group: jour, cancel-in-progress: false}
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: collecte/requirements.txt}
+      - run: pip install -q -r collecte/requirements.txt
+      - uses: actions/cache@v4
+        with: {path: input/parlements, key: "parlements-${{ github.run_id }}", restore-keys: parlements-}
+      - name: Une chambre par processus, huit à la fois
+        env: {CH: "${{ inputs.chambres }}"}
+        run: |
+          mkdir -p input/parlements
+          [ -n "$CH" ] || CH=$(python collecte/parlements.py --codes)
+          echo $CH | tr ' ' '\n' | xargs -P 8 -I{} timeout 5400 python collecte/parlements.py --seul {} || true
+          python collecte/parlements.py --index
+      - run: bash collecte/deposer.sh "Parlements du jour"
+        env: {GH_TOKEN: "${{ github.token }}"}

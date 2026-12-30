@@ -1,0 +1,21 @@
+name: Chaque heure - votes, Conseil de sécurité, contributions, dépêches, presse
+on:
+  schedule: [{cron: "17 * * * *"}]
+  workflow_dispatch:
+permissions: {contents: write, pages: write}
+concurrency: {group: heure, cancel-in-progress: false}
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: collecte/requirements.txt}
+      - run: pip install -q -r collecte/requirements.txt
+      - run: python collecte/onu.py
+        continue-on-error: true
+      - run: python collecte/presse.py
+        continue-on-error: true
+      - run: bash collecte/deposer.sh "Données de l'heure"
+        env: {GH_TOKEN: "${{ github.token }}"}
