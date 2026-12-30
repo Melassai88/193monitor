@@ -1,0 +1,33 @@
+name: Toutes les deux heures - traduction des nouveautés
+on:
+  schedule: [{cron: "37 */2 * * *"}]
+  workflow_dispatch:
+permissions: {contents: write, pages: write}
+concurrency: {group: traduire, cancel-in-progress: false}
+jobs:
+  traduction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      DEPOT: gemma-4-26B-A4B-it-GGUF
+      FICHIER: gemma-4-26B-A4B-it-UD-Q3_K_XL.gguf
+      VERSION: c099eb48e663fd284577b04978a94ffccb261841
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: collecte/requirements.txt}
+      - run: pip install -q -r collecte/requirements.txt
+      - id: reste
+        run: echo "n=$(python collecte/traduire.py --compter)" | tee -a "$GITHUB_OUTPUT"
+      - name: Modèle et moteur
+        if: steps.reste.outputs.n != '0'
+        run: |
+          sudo mkdir -p /mnt/m && sudo chown $USER /mnt/m
+          curl -sfL --retry 4 -o /mnt/m/m.gguf "https://huggingface.co/unsloth/$DEPOT/resolve/$VERSION/$FICHIER"
+          docker run -d --name moteur -p 127.0.0.1:8080:8080 -v /mnt/m:/m:ro ghcr.io/ggml-org/llama.cpp:server -m /m/m.gguf --host 0.0.0.0 --port 8080 -c 8192 -np 1 -t 4 --chat-template-kwargs '{"enable_thinking":false}'
+          for k in $(seq 90); do curl -sf http://127.0.0.1:8080/health && break; sleep 4; done
+      - if: steps.reste.outputs.n != '0'
+        run: python collecte/traduire.py
+      - if: steps.reste.outputs.n != '0'
+        run: bash collecte/deposer.sh "Traductions"
+        env: {GH_TOKEN: "${{ github.token }}"}

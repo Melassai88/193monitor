@@ -1,3 +1,5 @@
 requests
 httpx
 polars
+lxml
+pymupdf
